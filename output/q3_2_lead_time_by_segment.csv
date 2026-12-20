@@ -1,0 +1,5 @@
+market_segment,avg_lead_time,min_lead_time,max_lead_time,median_lead_time
+Group,70.71126489811611,0,365,48
+Offline,40.60793720017445,0,365,28
+Corporate,40.28222490931076,0,290,28
+Online,40.0786715278569,0,365,28
